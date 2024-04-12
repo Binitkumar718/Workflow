@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <FileVersion>1.2</FileVersion>
+    <AssemblyVersion>1.1</AssemblyVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.110" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="IIITS.JUNCTIONDB.DAL">
+      <HintPath>bin\Debug\net6.0\IIITS.JUNCTIONDB.DAL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
